@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  text-align: center;
+}
+button{
+  background-color: rgb(196, 197, 197);
+}
+button{
+   margin: 5px;
+  padding: 5px;
+  border-radius: 20px;
+}
+li{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+p{
+   background-color: rgb(99, 98, 98);
+   margin-right: 5px;
+   padding: 5px;
+   width: 170px;
+   word-wrap: break-word;
+   color: whitesmoke;
+   border-radius: 10px;
+}
+
+input {
+  margin: 5px;
+  padding: 5px;
+}
+div{
+   display: flex;
+   justify-content: center;
+}
+form{
+   
+   background-color: red;
+   text-align: center;
+   padding: 10px;
+}

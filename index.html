@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2 - Intermediate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Contact Form</h2>
+<div>
+<form onsubmit="return validateForm()">
+  <input type="text" id="name" placeholder="Name"><br>
+  <input type="email" id="email" placeholder="Email"><br>
+  <button type="submit">Submit</button>
+</form>
+</div>
+
+<h2>To-Do List</h2>
+<input type="text" id="taskInput" placeholder="New Task">
+<button onclick="addTask()">Add</button>
+
+<ul id="taskList">
+     <li>Your current Tasks</li>
+</ul>
+<script src="script.js"></script>
+</body>
+</html>
